@@ -1,0 +1,32 @@
+﻿<Window x:Class="BudgetTracker.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Budget Tracker" Height="450" Width="600">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0 0 0 10">
+            <TextBox x:Name="NameBox" Width="150" Margin="0 0 10 0"/>
+            <TextBox x:Name="AmountBox" Width="100" Margin="0 0 10 0"/>
+            <DatePicker x:Name="DateBox" Width="150" Margin="0 0 10 0"/>
+            <Button Content="Dodaj" Width="100" Click="AddTransaction"/>
+        </StackPanel>
+
+        <DataGrid Grid.Row="1" x:Name="TransactionGrid" AutoGenerateColumns="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Nazwa" Binding="{Binding Name}" Width="*"/>
+                <DataGridTextColumn Header="Kwota" Binding="{Binding Amount}" Width="100"/>
+                <DataGridTextColumn Header="Data" Binding="{Binding Date}" Width="150"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0 10 0 0">
+            <TextBlock Text="Podsumowanie miesiąca: "/>
+            <TextBlock x:Name="SummaryText" FontWeight="Bold"/>
+        </StackPanel>
+    </Grid>
+</Window>

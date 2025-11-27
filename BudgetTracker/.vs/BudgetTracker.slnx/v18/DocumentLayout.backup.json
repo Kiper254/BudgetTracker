@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|c:\\users\\4tp\\desktop\\budgettracker\\budgettracker\\budgettracker\\services\\dataservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|solutionrelative:budgettracker\\services\\dataservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|c:\\users\\4tp\\desktop\\budgettracker\\budgettracker\\budgettracker\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|solutionrelative:budgettracker\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|c:\\users\\4tp\\desktop\\budgettracker\\budgettracker\\budgettracker\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|solutionrelative:budgettracker\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|c:\\users\\4tp\\desktop\\budgettracker\\budgettracker\\budgettracker\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|solutionrelative:budgettracker\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|c:\\users\\4tp\\desktop\\budgettracker\\budgettracker\\budgettracker\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|solutionrelative:budgettracker\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|c:\\users\\4tp\\desktop\\budgettracker\\budgettracker\\budgettracker\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|solutionrelative:budgettracker\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|c:\\users\\4tp\\desktop\\budgettracker\\budgettracker\\budgettracker\\budgettracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{89A47333-C0D5-4B88-9236-9D42D7C70CB8}|BudgetTracker\\BudgetTracker.csproj|solutionrelative:budgettracker\\budgettracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataServices.cs",
+              "DocumentMoniker": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\Services\\DataServices.cs",
+              "RelativeDocumentMoniker": "BudgetTracker\\Services\\DataServices.cs",
+              "ToolTip": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\Services\\DataServices.cs",
+              "RelativeToolTip": "BudgetTracker\\Services\\DataServices.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:20:34.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "BudgetTracker\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\Models\\Transaction.cs",
+              "RelativeToolTip": "BudgetTracker\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:20:07.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BudgetTracker",
+              "DocumentMoniker": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\BudgetTracker.csproj",
+              "RelativeDocumentMoniker": "BudgetTracker\\BudgetTracker.csproj",
+              "ToolTip": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\BudgetTracker.csproj",
+              "RelativeToolTip": "BudgetTracker\\BudgetTracker.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-27T07:19:32.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\App.xaml.cs",
+              "RelativeDocumentMoniker": "BudgetTracker\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\App.xaml.cs",
+              "RelativeToolTip": "BudgetTracker\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:19:26.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\App.xaml",
+              "RelativeDocumentMoniker": "BudgetTracker\\App.xaml",
+              "ToolTip": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\App.xaml",
+              "RelativeToolTip": "BudgetTracker\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-27T07:19:14.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BudgetTracker\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\MainWindow.xaml",
+              "RelativeToolTip": "BudgetTracker\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-27T07:09:02.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BudgetTracker\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\4Tp\\Desktop\\BudgetTracker\\BudgetTracker\\BudgetTracker\\MainWindow.xaml.cs",
+              "RelativeToolTip": "BudgetTracker\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:09:00.533Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
